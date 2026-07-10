@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oxirast App</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; connect-src 'self' ws://localhost:*; style-src 'self' 'unsafe-inline';">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module">
+        import init from '/app.js';
+        init().then(() => { console.log("🚀 Oxirast Framework Initialized!"); });
+    </script>
+</body>
+</html>

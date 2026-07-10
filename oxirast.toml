@@ -1,0 +1,10 @@
+[project]
+name = "porfolio-new"
+version = "0.1.0"
+template = "default"
+
+[build]
+out_dir = "dist"
+
+[server]
+port = 3000
