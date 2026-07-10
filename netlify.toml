@@ -1,0 +1,9 @@
+[build]
+  command = "curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y && source $HOME/.cargo/env && cargo install oxirast-cli --force && oxirast-cli build"
+  publish = "dist"
+
+[context.production.environment]
+  # Ensures Rust is available in the shell
+  RUSTUP_HOME = "/opt/buildhome/.rustup"
+  CARGO_HOME = "/opt/buildhome/.cargo"
+  PATH = "/opt/buildhome/.cargo/bin:$PATH"
